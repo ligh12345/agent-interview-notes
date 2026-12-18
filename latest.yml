@@ -1,0 +1,8 @@
+version: 1.2.0
+files:
+  - url: https://github.com/ligh12345/agent-interview-notes/releases/download/v1.2.0/AI-Agent-Interview-Notes-Setup-1.2.0.exe
+    sha512: hSQter6zwLSrBIGIk7T1QKFFbRsExDN+2Hp1+55q0CktyObyIWj26s3bpvSzNEKOp5VFlLONxwivbVd3Onl+9A==
+    size: 113679751
+path: https://github.com/ligh12345/agent-interview-notes/releases/download/v1.2.0/AI-Agent-Interview-Notes-Setup-1.2.0.exe
+sha512: hSQter6zwLSrBIGIk7T1QKFFbRsExDN+2Hp1+55q0CktyObyIWj26s3bpvSzNEKOp5VFlLONxwivbVd3Onl+9A==
+releaseDate: '2026-12-16T18:00:01.709Z'

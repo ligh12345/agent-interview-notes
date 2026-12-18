@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Agent 面试笔记 · 在线更新源</title>
+<style>
+  body{margin:0;background:#f3f1eb;color:#1b2430;font:15px/1.7 "Segoe UI","Microsoft YaHei",system-ui,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:36px 20px 56px}
+  .card{background:#fff;border:1px solid #e6e2d9;border-radius:16px;padding:22px 22px 18px;box-shadow:0 8px 24px rgba(24,32,44,.06)}
+  h1{font-size:24px;margin:0 0 8px;letter-spacing:-.3px}
+  p{margin:0 0 10px;color:#4a5666}
+  code{font-family:Consolas,monospace;font-size:12.5px;background:#f4f2ed;border:1px solid #e6e2d9;border-radius:5px;padding:1px 5px;word-break:break-all}
+  ul{padding-left:20px;margin:10px 0 16px;color:#4a5666}
+  li{margin:4px 0}
+  a{color:#0f766e;font-weight:600}
+  table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:13.5px}
+  td{padding:7px 8px;border-top:1px solid #ece8df;vertical-align:top}
+  td:first-child{color:#657182;width:130px;white-space:nowrap}
+  .foot{color:#8892a0;font-size:12px;margin-top:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1>AI Agent 面试笔记 · 在线更新源</h1>
+    <p>这是桌面应用的在线更新源目录，由 GitHub Pages 提供静态托管。应用「在线更新」里填入下面这个地址即可检查更新：</p>
+    <p><code>https://ligh12345.github.io/agent-interview-notes/</code></p>
+    <table>
+      <tr><td>应用版本</td><td>v1.2.0（安装包见 <a href="https://github.com/ligh12345/agent-interview-notes/releases/tag/v1.2.0">GitHub Release v1.2.0</a>）</td></tr>
+      <tr><td>题库版本</td><td>v2026.12.17 · 204 题</td></tr>
+      <tr><td>题库清单</td><td><a href="./bank-latest.json">bank-latest.json</a> → <a href="./bank-2026.12.17.json">bank-2026.12.17.json</a></td></tr>
+      <tr><td>应用更新清单</td><td><a href="./latest.yml">latest.yml</a>（安装包与 blockmap 作为 Release 资产托管）</td></tr>
+    </table>
+    <p style="margin-top:14px">题库更新只在应用内下载并校验 SHA-256 与题目结构；应用更新通过 electron-updater 校验 <code>latest.yml</code> 中的 SHA-512。题库包更新记录：新增「场景题专项」36 题，并按 9 类真实面试情境给 101 道题打上场景分组（线上排障、系统设计、选型权衡、上下文记忆、工具异常、多 Agent、安全越权、RAG 排障、评测归因）。题库共 13 个模块、204 题。</p>
+    <p class="foot">此目录只需原样放到静态托管，不要手动修改 latest.yml 里的下载地址。</p>
+  </div>
+</main>
+</body>
+</html>
