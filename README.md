@@ -4,6 +4,6 @@
 
 - 题库清单：`bank-latest.json`
 - 应用更新清单：`latest.yml`（安装包与 blockmap 在 GitHub Releases）
-- 桌面安装包下载：https://github.com/ligh12345/agent-interview-notes/releases/tag/v1.3.0
+- 桌面安装包下载：https://github.com/ligh12345/agent-interview-notes/releases/tag/v1.4.0
 
 由 `scripts/deploy-github-pages.mjs` 自动生成，请勿手动修改。
