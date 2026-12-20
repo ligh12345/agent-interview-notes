@@ -5,5 +5,6 @@
 - 题库清单：`bank-latest.json`
 - 应用更新清单：`latest.yml`（安装包与 blockmap 在 GitHub Releases）
 - 桌面安装包下载：https://github.com/ligh12345/agent-interview-notes/releases/tag/v1.4.1
+- 安卓安装包下载：https://github.com/ligh12345/agent-interview-notes/releases/download/v1.4.1/AI-Agent-Interview-Notes-Android-1.4.1.apk
 
 由 `scripts/deploy-github-pages.mjs` 自动生成，请勿手动修改。
